@@ -5,10 +5,12 @@ on:
     paths:
       - 'calculator/calculator.py'
       - 'tests/**'
+      - '.github/workflows/tests.yml'
   pull_request:
     paths:
       - 'calculator/calculator.py'
       - 'tests/**'
+      - '.github/workflows/tests.yml'
 
 jobs:
   test:
